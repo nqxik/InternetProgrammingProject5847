@@ -1,0 +1,217 @@
+{
+  "cars": [
+    {
+      "id": "1",
+      "brand": "Audi",
+      "model": "RS6 Avant",
+      "year": 2021,
+      "type": "Wagon",
+      "price": 82000,
+      "horsepower": 600,
+      "topSpeed": 305,
+      "zeroToHundred": 3.6,
+      "imageUrl": "https://images.unsplash.com/photo-1762028160438-191f46f4d0f8?fm=jpg&ixlib=rb-4.1.0&q=80&w=1600",
+      "extras": [
+        "CarPlay",
+        "AWD",
+        "Air Suspension",
+        "Adaptive Cruise",
+        "Panoramic Roof"
+      ],
+      "description": "High-performance wagon with supercar pace and everyday usability."
+    },
+    {
+      "id": "2",
+      "brand": "BMW",
+      "model": "M3",
+      "year": 2022,
+      "type": "Sport",
+      "price": 75000,
+      "horsepower": 510,
+      "topSpeed": 290,
+      "zeroToHundred": 3.9,
+      "imageUrl": "https://images.unsplash.com/photo-1573689974476-ca78f6b8f3b8?fm=jpg&ixlib=rb-4.1.0&q=80&w=1600",
+      "extras": [
+        "Navigation",
+        "Leather",
+        "Launch Control",
+        "Track Mode"
+      ],
+      "description": "Iconic sport sedan with sharp handling and strong turbo power."
+    },
+    {
+      "id": "3",
+      "brand": "Ford",
+      "model": "Mustang GT",
+      "year": 2020,
+      "type": "Coupe",
+      "price": 52000,
+      "horsepower": 450,
+      "topSpeed": 250,
+      "zeroToHundred": 4.3,
+      "imageUrl": "https://images.unsplash.com/photo-1494905998402-395d579af36f?fm=jpg&ixlib=rb-4.1.0&q=80&w=1600",
+      "extras": [
+        "V8",
+        "Brembo",
+        "Sport Exhaust",
+        "RWD"
+      ],
+      "description": "Classic V8 muscle with modern tech and aggressive styling."
+    },
+    {
+      "id": "4",
+      "brand": "Hyundai",
+      "model": "Tucson",
+      "year": 2022,
+      "type": "SUV",
+      "price": 32000,
+      "horsepower": 187,
+      "topSpeed": 200,
+      "zeroToHundred": 9.2,
+      "imageUrl": "https://images.unsplash.com/photo-1646029642262-022158ff5794?fm=jpg&ixlib=rb-4.1.0&q=80&w=1600",
+      "extras": [
+        "Lane Assist",
+        "CarPlay",
+        "Heated Seats",
+        "Camera"
+      ],
+      "description": "Comfortable and efficient SUV with great value."
+    },
+    {
+      "id": "5",
+      "brand": "Porsche",
+      "model": "911 (964)",
+      "year": 1991,
+      "type": "Sport",
+      "price": 98000,
+      "horsepower": 250,
+      "topSpeed": 260,
+      "zeroToHundred": 5.7,
+      "imageUrl": "https://images.unsplash.com/photo-1597849428022-92605a5e5309?fm=jpg&ixlib=rb-4.1.0&q=80&w=1600",
+      "extras": [
+        "Classic",
+        "RWD",
+        "Collector",
+        "Analog Feel"
+      ],
+      "description": "Timeless 911 shape and a legendary driving experience."
+    },
+    {
+      "id": "6",
+      "brand": "Tesla",
+      "model": "Model 3",
+      "year": 2021,
+      "type": "Sedan",
+      "price": 45000,
+      "horsepower": 283,
+      "topSpeed": 233,
+      "zeroToHundred": 5.6,
+      "imageUrl": "https://images.unsplash.com/photo-1572191267337-c1705e46645c?fm=jpg&ixlib=rb-4.1.0&q=80&w=1600",
+      "extras": [
+        "EV",
+        "Autopilot",
+        "OTA Updates",
+        "Fast Charging"
+      ],
+      "description": "Popular electric sedan with instant torque and simple interior."
+    },
+    {
+      "id": "7",
+      "brand": "Nissan",
+      "model": "GT-R (R35)",
+      "year": 2018,
+      "type": "Sport",
+      "price": 88000,
+      "horsepower": 565,
+      "topSpeed": 315,
+      "zeroToHundred": 2.9,
+      "imageUrl": "https://images.unsplash.com/photo-1752758530238-3a42dfe66bd5?fm=jpg&ixlib=rb-4.1.0&q=80&w=1600",
+      "extras": [
+        "AWD",
+        "Launch Control",
+        "Twin Turbo",
+        "Supercar Killer"
+      ],
+      "description": "Brutal acceleration with AWD grip and iconic performance."
+    },
+    {
+      "id": "8",
+      "brand": "Toyota",
+      "model": "Supra",
+      "year": 2021,
+      "type": "Coupe",
+      "price": 57000,
+      "horsepower": 382,
+      "topSpeed": 250,
+      "zeroToHundred": 4.1,
+      "imageUrl": "https://images.unsplash.com/photo-1741237947653-e1d8d5484cfb?fm=jpg&ixlib=rb-4.1.0&q=80&w=1600",
+      "extras": [
+        "RWD",
+        "Turbo",
+        "Sport Mode",
+        "Brembo"
+      ],
+      "description": "Modern turbo coupe with strong tuning culture and great looks."
+    },
+    {
+      "id": "9",
+      "brand": "Lamborghini",
+      "model": "Huracán",
+      "year": 2020,
+      "type": "Supercar",
+      "price": 220000,
+      "horsepower": 631,
+      "topSpeed": 325,
+      "zeroToHundred": 2.9,
+      "imageUrl": "https://images.unsplash.com/photo-1740806826463-eaed9946bed3?fm=jpg&ixlib=rb-4.1.0&q=80&w=1600",
+      "extras": [
+        "V10",
+        "AWD",
+        "Carbon",
+        "Launch Control"
+      ],
+      "description": "Exotic V10 sound, insane presence, and track-ready performance."
+    },
+    {
+      "id": "10",
+      "brand": "Volkswagen",
+      "model": "Golf R",
+      "year": 2022,
+      "type": "Hatchback",
+      "price": 46000,
+      "horsepower": 315,
+      "topSpeed": 250,
+      "zeroToHundred": 4.7,
+      "imageUrl": "https://images.unsplash.com/photo-1749417483088-9ed77c3c3e15?fm=jpg&ixlib=rb-4.1.0&q=80&w=1600",
+      "extras": [
+        "AWD",
+        "Practical",
+        "Fast",
+        "Great Daily"
+      ],
+      "description": "Practical hot hatch with AWD traction and strong performance."
+    },
+    {
+      "id": "1766500725338",
+      "brand": "Volkswagen",
+      "model": "Golf 5 GTI",
+      "type": "Hatchback",
+      "price": 10000,
+      "horsepower": 350,
+      "topSpeed": 280,
+      "imageUrl": "https://images.unsplash.com/photo-1568048773966-a18abfbffbfd?q=80&w=1121&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "extras": [
+        "Leather seats",
+        "Eibach Sport Supsension",
+        "BI XENON Headlights"
+      ],
+      "year": 2008,
+      "zeroTo100": 4.2,
+      "torqueNm": 650,
+      "drivetrain": "FWD",
+      "transmission": "Automatic",
+      "description": "This is the legendary car of 2008... Made for the track."
+    }
+  ],
+  "savedComparisons": []
+}
